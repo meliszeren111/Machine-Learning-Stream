@@ -77,3 +77,7 @@ Below is the complete list of all 56 algorithms and preprocessing tools implemen
 - PolynomialFeatures
 - SplineTransformer
 - RBFSampler (Radial Basis Function Sampler)
+
+# # How to run?
+Pls write this code to your terminal in the main directory:
+streamlit run frontend/app.py
